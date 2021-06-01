@@ -1,2 +1,4 @@
-*data/
+*data/firm_data.csv
 .DS_Store
+.Rproj.user
+**/*.ipynb_checkpoints
