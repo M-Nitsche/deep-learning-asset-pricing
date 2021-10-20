@@ -1,4 +1,6 @@
 *data/firm_data.csv
+*data/firm_data_rank_trans_shifted_bias_free.csv
 .DS_Store
 .Rproj.user
 **/*.ipynb_checkpoints
+logs/
