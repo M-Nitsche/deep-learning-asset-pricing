@@ -1,0 +1,14 @@
+# Versions the notebooks were last tested with, on Python 3.10.
+# pandas 2 and scikit-learn 1.3 removed functions that the notebooks use.
+pandas==1.5.3
+numpy==1.26.4
+scikit-learn==1.2.2
+scipy==1.15.3
+statsmodels==0.15.0
+tensorflow==2.15.1
+keras-tuner==1.4.8
+matplotlib==3.10.9
+yfinance==1.8.0
+tqdm==4.70.1
+jupyterlab
+ipywidgets

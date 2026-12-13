@@ -1,6 +1,9 @@
-*data/firm_data.csv
-*data/firm_data_rank_trans_shifted_bias_free.csv
-.DS_Store
-.Rproj.user
-**/*.ipynb_checkpoints
+# licensed or downloaded data, and files that contain company-level rows
+data/
+results/*predictions*.csv
+results_q2/
+
 logs/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
