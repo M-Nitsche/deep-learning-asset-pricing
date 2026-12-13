@@ -38,10 +38,9 @@ No model clearly wins. Measured by Sharpe ratio, the neural networks with all in
 
 The return is per dollar invested on both sides, so half of long minus short. The Sharpe ratio is annualised, after subtracting the T-bill rate. Trading costs are not included.
 
-**Do not use the table for all stocks** ([`evaluation_table.csv`](results/evaluation_table.csv) and the LaTeX version in `tables`). A check in 2026 showed that seven of its nine prediction files carry the name of another model, so its model names are partly wrong. The check found no such problem in the files behind the table above.
-
 ## Limits
 
+- There are no results for all stocks together. In 2021 several of those prediction files were saved under the name of another model, so that table was wrong and is removed.
 - The preselected characteristics come from a paper that used data up to 2014. Models with these inputs, and the scaling of the data, know a little about the future.
 - The elastic net often dropped every characteristic, for example in 71 of 281 months in [`ENet_feature_selection_foi.csv`](results/ENet_feature_selection_foi.csv). It then predicts the same return for every stock and the ranking means nothing.
 - The Diebold-Mariano tests in the notebooks treat all stocks in a month as independent, so their p-values are far too small.
