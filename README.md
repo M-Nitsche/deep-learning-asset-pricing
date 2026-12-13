@@ -6,7 +6,7 @@ Can machine learning predict stock returns better than a simple regression? This
   <img src="figures/rf_feature_importance_foi.png" alt="Heatmap of random forest feature importance per month from 1990 to 2014 for 13 company characteristics" width="850">
 </p>
 
-How much each of 13 company characteristics mattered to the random forest, month by month. On average the change in shares outstanding (`d_shrout`) came first, then the profit margin relative to the industry (`pm_adj`), the distance to the 52-week high (`rel_to_high_price`) and company size (`lme`).
+How much each of the 13 preselected characteristics mattered to the random forest for all stocks, month by month. (Without small companies, 11 are preselected.) On average the change in shares outstanding (`d_shrout`) came first, then the profit margin relative to the industry (`pm_adj`), the distance to the 52-week high (`rel_to_high_price`) and company size (`lme`).
 
 I worked on it between May and October 2021.
 
